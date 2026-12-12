@@ -17,4 +17,3 @@ COPY --from=build-env /app /app
 WORKDIR /app
 CMD ["hello.js"]
 
-
